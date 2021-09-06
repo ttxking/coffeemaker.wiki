@@ -17,3 +17,21 @@ List of test cases
 | 14 | testPurchaseBeverage()                       | Test purchase beverage with valid input                                               |        7       |
 | 15 | testPurchaseBeverageWithNotEnoughMoney()     | Test purchase beverage with  not enough money input                                   |        7       |
 | 16 | testPurchaseBeverageWithNotEnoughInventory() | Test purchase beverage with not enough inventory stock                                |        7         |
+| 17 | testPurchaseBeverageWithNonValidRecipe()     | Test purchase beverage with non valid recipe                                          |        7         |
+| 18 | testSetChocolate()                           | Test settinh chocolate value in the inventory                                         |
+|
+| 19 | testAddChocolateWithNonInteger()             | Test adding chocolate with non integer value in the inventory                         |              |
+| 20 | testAddChocolateWithNegativeInteger()        | Test adding chocolate with negative integer value in the inventory                    |              |
+| 21 | testSetCoffee()                              | Test setting coffee value in the inventory                                            |
+|
+| 22 | testAddCoffeeWithNonInteger()                | Test adding coffee with non integer value in the inventory                            |              |
+| 23 | testAddCoffeeWithNegativeInteger()           | Test adding cofee with negative integer value in the inventory                        |              |
+| 24 | testSetMilk()                                | Test setting milk value in the inventory                                              |
+|
+| 25 | testAddMilkWithNonInteger()                  | Test adding milk with non integer value in the inventory                              |                |
+| 26 | testAddMilkWithNegativeInteger()             | Test adding milk with negative integer value in the inventory                         |              |
+| 27 | testSetSugar()                               | Test setting sugar value in the inventory                                             |
+|
+| 28 | testAddSugarWithNonInteger()                 | Test adding sugar with non integer value in the inventory                             |              |
+| 29 | testAddSugarWithNegativeInteger()            | Test adding sugar with negative integer value in the inventory                        |              |
+| 30 | testEnoughIngredients()                      | Test checking if the inventory have the ingredients for specific recipe               |              |
