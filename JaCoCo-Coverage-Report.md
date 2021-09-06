@@ -3,4 +3,4 @@
 
 ## Report  
 ![Coverage Report](https://cdn.discordapp.com/attachments/803211126187753492/884421111742337054/Screen_Shot_2564-09-06_at_18.03.41.png)
-
+`Inventory` and `CoffeeMaker` got 100% coverage
